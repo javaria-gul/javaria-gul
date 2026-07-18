@@ -11,5 +11,4 @@ I'm currently working on Developing full-stack software systems with modern fram
 ![](https://github-readme-stats.shion.dev/api?username=javaria-gul&theme=shadow_green&hide_border=false&count_private=true)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=javaria-gul&theme=shadow_green&hide_border=false&count_private=true&layout=compact)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=javaria-gul&theme=radical&no-frame=false&no-bg=true&margin-w=4&filter=Stars,Commits,Repo,PR,Issues)
+
